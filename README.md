@@ -33,7 +33,7 @@ npm install
 ```
 
 2. Create a `.env` file in the project root:
-
+- first download the Csv file from Data Folder and uplaod it on supabase data base then create .env file
 ```
 VITE_SUPABASE_URL=your_supabase_url
 VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
