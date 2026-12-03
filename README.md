@@ -3,7 +3,7 @@
 A modern BMW showroom website where you can look at every car in 3D. Spin the car, zoom in, change the lighting, and see the price and specs.
 
 Built as a Web Engineering semester project.
-
+- **Live Demo:** [https://bmw-showroom-website.vercel.app](https://bmw-showroom-website.vercel.app)
 ## Features
 
 - Full-screen home page with a 3D BMW
